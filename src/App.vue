@@ -4,6 +4,7 @@
   const message = ref('Hello Vue');
   const count = ref(0);
   const isOn = ref(false);
+  const inputText = ref('');
 </script>
 
 <template>
@@ -15,6 +16,10 @@
 
   <p>Status: {{ isOn ? 'on' : 'off' }}</p>
   <button @click="isOn = !isOn">toggle</button>
+
+  <p>Input Text: {{ inputText }}</p>
+  <input v-model="inputText">
+  <input v-model="inputText">
 </template>
 
 <style scoped></style>
